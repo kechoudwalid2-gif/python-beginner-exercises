@@ -1,1 +1,8 @@
+# Excercise 1: Swap the number without using third varible
+a = float(input("enter the 1st number's value : "))
+b = float(input("enter the 2nd number's value : "))
 
+a = a + b
+b = a - b
+a = a - b
+print(f"{a}  and  {b}")
